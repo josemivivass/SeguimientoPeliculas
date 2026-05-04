@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">ProyectoFinalAndroid</string>
+    <string name="default_web_client_id">166468609078-gu9cucvnh714u3jff7kbs2nb9btolan1.apps.googleusercontent.com</string>
+
+    <string name="nav_explore">Explorar</string>
+    <string name="nav_pending">Pendientes</string>
+    <string name="nav_recommended">Recomendadas</string>
+    <string name="nav_tracking">Seguimiento</string>
+
+    <string name="tab_movies">PELÍCULAS</string>
+    <string name="tab_series">SERIES</string>
+    <string name="search_hint">Buscar por título...</string>
+    <string name="btn_order">Ordenar</string>
+    <string name="btn_filter">Filtros</string>
+
+    <string name="synopsis">Sinopsis</string>
+    <string name="information">Información</string>
+    <string name="type">Tipo</string>
+    <string name="seasons">Temporadas</string>
+    <string name="platform">Plataforma</string>
+    <string name="production_company">Productora</string>
+    <string name="add_to_pending">Añadir a pendientes</string>
+    <string name="find_similar">Encuentra similares</string>
+    <string name="comments">Comentarios</string>
+    <string name="write_comment">Escribe tu comentario...</string>
+
+    <string name="watched_on">Visto el:</string>
+    <string name="your_uploaded_image">Tu imagen subida:</string>
+    <string name="recommended_for_you">Recomendadas para ti</string>
+    <string name="searching_tastes">Buscando tus gustos...</string>
+    <string name="add_content_pending_recommendations">Añade contenido a Pendientes para recibir recomendaciones.</string>
+
+    <string name="settings_title">Ajustes</string>
+    <string name="username_label">Nombre de usuario</string>
+    <string name="language_label">Idioma preferido</string>
+    <string name="wifi_only_title">Solo cargar imágenes con Wi-Fi</string>
+    <string name="wifi_only_desc">Ahorra datos móviles cargando imágenes solo cuando estés conectado a Wi-Fi</string>
+    <string name="theme_title">Tema</string>
+    <string name="theme_light">Claro</string>
+    <string name="theme_dark">Oscuro</string>
+    <string name="btn_save_settings">GUARDAR CAMBIOS</string>
+    <string name="btn_reset_settings">RESETEAR PREFERENCIAS</string>
+    <string name="btn_logout">CERRAR SESIÓN</string>
+
+    <string name="settings_saved">Ajustes guardados</string>
+    <string name="settings_reset">Preferencias reseteadas</string>
+
+    <string name="dialog_welcome_title">¡Hola!</string>
+    <string name="dialog_welcome_msg">Para personalizar tu experiencia, puedes configurar tu nombre en los ajustes. ¿Quieres hacerlo ahora?</string>
+    <string name="go_to_settings">Ir a Ajustes</string>
+    <string name="later">Más tarde</string>
+    <string name="hello_user">Hola, %s</string>
+    <string name="pending_reminder">¿Has visto ya tu película o serie pendiente %s?</string>
+    <string name="go_to_tracking">Ir a Seguimiento</string>
+    <string name="not_seen_yet">Aún no la he visto</string>
+    <string name="saved_to_pending">Guardado en Pendientes</string>
+
+    <string name="title_detail">Detalle</string>
+    <string name="title_settings">Ajustes</string>
+    <string name="title_add_tracking">Añadir Seguimiento</string>
+    <string name="title_tracking_detail">Detalle Seguimiento</string>
+    <string name="title_similar">Similares</string>
+
+    <string name="my_pending">Mis Pendientes</string>
+    <string name="explore_more_content">Explorar más contenido</string>
+
+    <string name="similar_to">Similares a %s</string>
+    <string name="your_pending_titles">tus pendientes</string>
+    <string name="because_you_want_to_watch">Porque quieres ver: %s</string>
+    <string name="add_content_pending_personalized">Añade contenido a Pendientes para recibir recomendaciones personalizadas.</string>
+    <string name="no_exact_recommendations">No hay recomendaciones exactas registradas para esta obra todavía.</string>
+
+    <string name="search_by_title">Buscar por título...</string>
+    <string name="order_by">Ordenar por:</string>
+    <string name="filter_by">Filtrar por:</string>
+    <string name="order_date_desc">Fecha (Más recientes)</string>
+    <string name="order_date_asc">Fecha (Más antiguos)</string>
+    <string name="order_rating_desc">Puntuación (Mayor a menor)</string>
+    <string name="order_rating_asc">Puntuación (Menor a mayor)</string>
+    <string name="filter_all_ratings">Todas las puntuaciones</string>
+    <string name="filter_4_stars">Solo 4 estrellas o más</string>
+    <string name="filter_3_stars">Solo 3 estrellas o más</string>
+    <string name="add_tracking_desc">Añadir seguimiento</string>
+
+    <string name="title_type">Tipo</string>
+    <string name="title_label">Título</string>
+    <string name="date_watched_label">Fecha de visualización</string>
+    <string name="date_placeholder">dd/mm/aaaa</string>
+    <string name="rating_label">Puntuación</string>
+    <string name="memory_image_label">Imagen de recuerdo (opcional)</string>
+    <string name="btn_upload_image">Subir imagen</string>
+    <string name="btn_save_tracking">Guardar seguimiento</string>
+    <string name="search_button">Buscar</string>
+    <string name="fill_title_date">Rellena el título y la fecha</string>
+    <string name="saved_successfully">Guardado correctamente</string>
+
+    <string name="watch_trailer">▶ Ver trailer</string>
+    <string name="type_movie">Película</string>
+    <string name="type_tv_show">Serie de TV</string>
+    <string name="added_to_pending">Añadido a pendientes</string>
+    <string name="comments_count">Comentarios (%d)</string>
+    <string name="trailer_not_available">Tráiler no disponible</string>
+    <string name="similar_movies">Películas similares</string>
+    <string name="comments_zero">Comentarios (0)</string>
+
+    <string name="mark_as_watched">Marcar como visto</string>
+
+    <string name="removed_from_pending">Eliminado de pendientes</string>
+
+    <string name="no_synopsis">Sinopsis no disponible en este idioma.</string>
+
+    <string name="unknown_title">Desconocido</string>
+
+    <string name="my_tracking">Mi Seguimiento</string>
+    <string name="search">Buscar...</string>
+    <string name="advanced_filters">Filtros avanzados</string>
+    <string name="sort">Ordenar</string>
+    <string name="filters">Filtros</string>
+
+    <string name="type_label">Tipo</string>
+    <string name="all_types">Todos los tipos</string>
+
+    <string name="date_from">Desde:</string>
+    <string name="date_to">Hasta:</string>
+    <string name="select_date">Seleccionar fecha</string>
+    <string name="rating_min">Puntuación mínima:</string>
+    <string name="reset_filters">Restablecer</string>
+    <string name="apply_filters">Aplicar filtros</string>
+
+    <string name="select_profile_photo">Seleccionar foto de perfil</string>
+    <string name="uploading_photo">Subiendo foto...</string>
+    <string name="photo_updated">Foto de perfil actualizada</string>
+    <string name="error_uploading">Error al subir la imagen</string>
+</resources>

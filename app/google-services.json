@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "166468609078",
+    "project_id": "tmdb-app-cda87",
+    "storage_bucket": "tmdb-app-cda87.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:166468609078:android:9e3e14ef6a92e2a8942497",
+        "android_client_info": {
+          "package_name": "ies.agora"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA6SrO_TWa-ODtXfw2BRWVsVYisl45DJcg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

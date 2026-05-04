@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FinalProyecAndroid</string>
+
+    <string name="nav_explore">Explore</string>
+    <string name="nav_pending">Pending</string>
+    <string name="nav_recommended">Recommended</string>
+    <string name="nav_tracking">Tracking</string>
+
+    <string name="tab_movies">MOVIES</string>
+    <string name="tab_series">TV SHOWS</string>
+    <string name="search_hint">Search by title...</string>
+    <string name="btn_order">Sort</string>
+    <string name="btn_filter">Filters</string>
+
+    <string name="synopsis">Synopsis</string>
+    <string name="information">Information</string>
+    <string name="type">Type</string>
+    <string name="seasons">Seasons</string>
+    <string name="platform">Platform</string>
+    <string name="production_company">Production</string>
+    <string name="add_to_pending">Add to Pending</string>
+    <string name="find_similar">Find Similar</string>
+    <string name="comments">Comments</string>
+    <string name="write_comment">Write your comment...</string>
+
+    <string name="watched_on">Watched on:</string>
+    <string name="your_uploaded_image">Your uploaded image:</string>
+    <string name="recommended_for_you">Recommended for you</string>
+    <string name="searching_tastes">Searching your tastes...</string>
+    <string name="add_content_pending_recommendations">Add content to Pending to receive recommendations.</string>
+
+    <string name="settings_title">Settings</string>
+    <string name="username_label">Username</string>
+    <string name="language_label">Preferred Language</string>
+    <string name="wifi_only_title">Load images on Wi-Fi only</string>
+    <string name="wifi_only_desc">Save mobile data by loading images only when connected to Wi-Fi</string>
+    <string name="theme_title">Theme</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="btn_save_settings">SAVE CHANGES</string>
+    <string name="btn_reset_settings">RESET PREFERENCES</string>
+    <string name="btn_logout">LOG OUT</string>
+
+    <string name="settings_saved">Settings saved</string>
+    <string name="settings_reset">Preferences reset</string>
+
+    <string name="dialog_welcome_title">Hello!</string>
+    <string name="dialog_welcome_msg">To personalize your experience, you can set your name in the settings. Do you want to do it now?</string>
+    <string name="go_to_settings">Go to Settings</string>
+    <string name="later">Later</string>
+    <string name="hello_user">Hello, %s</string>
+    <string name="pending_reminder">Have you watched your pending title %s yet?</string>
+    <string name="go_to_tracking">Go to Tracking</string>
+    <string name="not_seen_yet">Not seen yet</string>
+    <string name="saved_to_pending">Saved to Pending</string>
+
+    <string name="title_detail">Detail</string>
+    <string name="title_settings">Settings</string>
+    <string name="title_add_tracking">Add Tracking</string>
+    <string name="title_tracking_detail">Tracking Detail</string>
+    <string name="title_similar">Similar</string>
+
+    <string name="my_pending">My Pending</string>
+    <string name="explore_more_content">Explore more content</string>
+
+    <string name="similar_to">Similar to %s</string>
+    <string name="your_pending_titles">your pending titles</string>
+    <string name="because_you_want_to_watch">Because you want to watch: %s</string>
+    <string name="add_content_pending_personalized">Add content to Pending to receive personalized recommendations.</string>
+    <string name="no_exact_recommendations">No exact recommendations found for this title yet.</string>
+
+    <string name="search_by_title">Search by title...</string>
+    <string name="order_by">Order by:</string>
+    <string name="filter_by">Filter by:</string>
+    <string name="order_date_desc">Date (Newest first)</string>
+    <string name="order_date_asc">Date (Oldest first)</string>
+    <string name="order_rating_desc">Rating (Highest to lowest)</string>
+    <string name="order_rating_asc">Rating (Lowest to highest)</string>
+    <string name="filter_all_ratings">All ratings</string>
+    <string name="filter_4_stars">4 stars or more</string>
+    <string name="filter_3_stars">3 stars or more</string>
+    <string name="add_tracking_desc">Add tracking</string>
+
+    <string name="title_type">Type</string>
+    <string name="title_label">Title</string>
+    <string name="date_watched_label">Date Watched</string>
+    <string name="date_placeholder">dd/mm/yyyy</string>
+    <string name="rating_label">Rating</string>
+    <string name="memory_image_label">Memory Image (Optional)</string>
+    <string name="btn_upload_image">Upload Image</string>
+    <string name="btn_save_tracking">Save Tracking</string>
+    <string name="search_button">Search</string>
+    <string name="fill_title_date">Please fill in title and date</string>
+    <string name="saved_successfully">Saved successfully</string>
+
+    <string name="watch_trailer">▶ Watch trailer</string>
+    <string name="type_movie">Movie</string>
+    <string name="type_tv_show">TV Show</string>
+    <string name="added_to_pending">Added to pending</string>
+    <string name="comments_count">Comments (%d)</string>
+    <string name="trailer_not_available">Trailer not available</string>
+    <string name="similar_movies">Similar titles</string>
+    <string name="comments_zero">Comments (0)</string>
+
+    <string name="mark_as_watched">Mark as watched</string>
+
+    <string name="removed_from_pending">Removed from pending</string>
+
+    <string name="no_synopsis">Synopsis not available in this language.</string>
+
+    <string name="unknown_title">Unknown</string>
+
+    <string name="my_tracking">My Tracking</string>
+    <string name="search">Search...</string>
+    <string name="advanced_filters">Advanced filters</string>
+    <string name="sort">Sort</string>
+    <string name="filters">Filters</string>
+
+    <string name="type_label">Type</string>
+    <string name="all_types">All types</string>
+
+    <string name="date_from">From:</string>
+    <string name="date_to">To:</string>
+    <string name="select_date">Select date</string>
+    <string name="rating_min">Minimum rating:</string>
+    <string name="reset_filters">Reset</string>
+    <string name="apply_filters">Apply filters</string>
+
+    <string name="select_profile_photo">Select profile photo</string>
+    <string name="uploading_photo">Uploading photo...</string>
+    <string name="photo_updated">Profile photo updated</string>
+    <string name="error_uploading">Error uploading image</string>
+
+</resources>

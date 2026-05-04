@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:padding="32dp" android:gravity="center" android:background="@color/bg_app">
+
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Bienvenido" android:textSize="28sp" android:textStyle="bold" android:textColor="@color/text_primary" android:layout_marginBottom="8dp"/>
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Inicia sesión para continuar" android:textColor="@color/text_secondary" android:layout_marginBottom="32dp"/>
+
+    <EditText android:id="@+id/etLoginEmail" android:layout_width="match_parent" android:layout_height="50dp" android:hint="Correo electrónico" android:inputType="textEmailAddress" android:textColor="@color/text_primary"/>
+    <EditText android:id="@+id/etLoginPass" android:layout_width="match_parent" android:layout_height="50dp" android:hint="Contraseña" android:inputType="textPassword" android:layout_marginTop="16dp" android:textColor="@color/text_primary"/>
+
+    <TextView android:id="@+id/tvForgotPass" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="¿Olvidaste tu contraseña?" android:textColor="@color/text_secondary" android:layout_gravity="end" android:layout_marginTop="8dp" android:layout_marginBottom="24dp"/>
+
+    <Button android:id="@+id/btnLogin" android:layout_width="match_parent" android:layout_height="60dp" android:text="Iniciar sesión" android:backgroundTint="@color/text_primary" android:textColor="@color/bg_app"/>
+
+    <Button android:id="@+id/btnGoogleLogin" android:layout_width="match_parent" android:layout_height="60dp" android:text="Continuar con Google" android:layout_marginTop="16dp" android:backgroundTint="#FFFFFF" android:textColor="#000000"/>
+
+    <TextView android:id="@+id/tvGoToRegister" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="¿No tienes cuenta? Regístrate" android:textColor="@color/accent_yellow" android:layout_marginTop="32dp"/>
+</LinearLayout>

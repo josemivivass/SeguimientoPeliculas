@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/listFragment">
+
+    <fragment
+        android:id="@+id/listFragment"
+        android:name="ies.agora.ui.ListFragment"
+        android:label="@string/nav_explore"
+        tools:layout="@layout/fragment_list">
+        <action
+            android:id="@+id/action_listFragment_to_detailFragment"
+            app:destination="@id/detailFragment" />
+        <action
+            android:id="@+id/action_listFragment_to_settingsFragment"
+            app:destination="@id/settingsFragment" />
+        <action
+            android:id="@+id/action_listFragment_to_addTrackingFragment"
+            app:destination="@id/addTrackingFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/pendingFragment"
+        android:name="ies.agora.ui.PendingFragment"
+        android:label="@string/nav_pending"
+        tools:layout="@layout/fragment_pending" />
+
+    <fragment
+        android:id="@+id/recommendationsFragment"
+        android:name="ies.agora.ui.RecommendationsFragment"
+        android:label="@string/nav_recommended"
+        tools:layout="@layout/fragment_recommendations" />
+
+    <fragment
+        android:id="@+id/trackingListFragment"
+        android:name="ies.agora.ui.TrackingListFragment"
+        android:label="@string/nav_tracking"
+        tools:layout="@layout/fragment_tracking">
+        <action
+            android:id="@+id/action_trackingList_to_addTracking"
+            app:destination="@id/addTrackingFragment" />
+        <action
+            android:id="@+id/action_trackingList_to_detail"
+            app:destination="@id/trackingDetailFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/detailFragment"
+        android:name="ies.agora.ui.DetailFragment"
+        android:label="@string/title_detail"
+        tools:layout="@layout/fragment_detail" />
+
+    <fragment
+        android:id="@+id/similarFragment"
+        android:name="ies.agora.ui.RecommendationsFragment"
+        android:label="@string/title_similar"
+        tools:layout="@layout/fragment_recommendations" />
+
+    <fragment
+        android:id="@+id/settingsFragment"
+        android:name="ies.agora.ui.SettingsFragment"
+        android:label="@string/title_settings"
+        tools:layout="@layout/fragment_settings" />
+
+    <fragment
+        android:id="@+id/addTrackingFragment"
+        android:name="ies.agora.ui.AddTrackingFragment"
+        android:label="@string/title_add_tracking"
+        tools:layout="@layout/fragment_add_tracking" />
+
+    <fragment
+        android:id="@+id/trackingDetailFragment"
+        android:name="ies.agora.ui.TrackingDetailFragment"
+        android:label="@string/title_tracking_detail"
+        tools:layout="@layout/fragment_tracking_detail" />
+
+</navigation>

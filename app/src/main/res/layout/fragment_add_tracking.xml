@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#FFFFFF">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:padding="16dp"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/title_type" android:textStyle="bold" />
+            <RadioGroup android:id="@+id/rgType" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+                <RadioButton android:id="@+id/rbMovie" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="@string/tab_movies" android:checked="true"/>
+                <RadioButton android:id="@+id/rbTv" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="@string/tab_series"/>
+            </RadioGroup>
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/title_label" android:textStyle="bold" android:layout_marginTop="16dp"/>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+                <EditText android:id="@+id/etSearchQuery" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:hint="@string/search_hint" />
+                <Button android:id="@+id/btnSearch" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/search_button" android:backgroundTint="#FFCC00" android:textColor="#000000"/>
+            </LinearLayout>
+
+            <Spinner android:id="@+id/spinnerResults" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp"/>
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/date_watched_label" android:textStyle="bold" android:layout_marginTop="16dp"/>
+            <TextView android:id="@+id/tvDate" android:layout_width="match_parent" android:layout_height="50dp" android:text="@string/date_placeholder" android:gravity="center_vertical" android:textSize="16sp" />
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/rating_label" android:textStyle="bold" android:layout_marginTop="16dp"/>
+            <RatingBar android:id="@+id/ratingBar" android:layout_width="wrap_content" android:layout_height="wrap_content" android:numStars="5" android:stepSize="0.5"/>
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/memory_image_label" android:textStyle="bold" android:layout_marginTop="16dp"/>
+            <Button android:id="@+id/btnUploadImage" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/btn_upload_image" />
+
+            <ImageView android:id="@+id/ivPreview" android:layout_width="match_parent" android:layout_height="200dp" android:scaleType="centerCrop" android:layout_marginTop="8dp" android:layout_marginBottom="16dp"/>
+
+        </LinearLayout>
+    </ScrollView>
+
+    <Button
+        android:id="@+id/btnSaveTracking"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="@string/btn_save_tracking"
+        android:backgroundTint="#FFCC00"
+        android:textColor="#000000"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="16dp"/>
+
+</LinearLayout>
